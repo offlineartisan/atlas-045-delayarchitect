@@ -1,10 +1,16 @@
 # atlas-045-delayarchitect
 
-Visual musical editor for multi-tap delays
+**Tap blueprint** · Position and level individual delay taps.
+
+![Atlas 045 Tap blueprint CLAP editor with Span, Spread, Regen and Blend controls](docs/screenshot.png)
+
+[More in Delay and echo](https://github.com/offlineartisan/gedk-atlas#delay-and-echo) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [jpcima/DelayArchitect](https://github.com/jpcima/DelayArchitect) (BSD-2-Clause) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Visual musical editor for multi-tap delays
 
 ## Download (Linux & macOS CLAP)
 
